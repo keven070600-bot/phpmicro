@@ -1,17 +1,17 @@
-# 🚀 PhpMicro
+# PhpMicro
 
 Um microframework PHP minimalista, criado do zero com foco em simplicidade, clareza e boas práticas.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-- ⚡ Roteamento HTTP (GET, POST, PUT, DELETE)
-- 🧩 Injeção de Dependência (Service Container)
-- 🔒 Middleware (autenticação, CORS, etc.)
-- 📄 Renderização de Views (templates simples)
-- 🌍 Variáveis de Ambiente (.env)
-- 🛡️ Tratamento de Erros e Exceções
+- Roteamento HTTP (GET, POST, PUT, DELETE)
+- Injeção de Dependência (Service Container)
+- Middleware (autenticação, CORS, etc.)
+- Renderização de Views (templates simples)
+- Variáveis de Ambiente (.env)
+- Tratamento de Erros e Exceções
 
-## 📁 Estrutura
+## Estrutura
 
 ```
 microframework/
@@ -42,7 +42,7 @@ microframework/
 └── README.md
 ```
 
-## 🚀 Início Rápido
+## Início Rápido
 
 ```bash
 # 1. Clone o repositório
@@ -59,7 +59,7 @@ cp .env.example .env
 php -S localhost:8000 -t public
 ```
 
-## 📌 Exemplo de Uso
+## Exemplo de Uso
 
 ```php
 // routes/web.php
@@ -77,6 +77,6 @@ $app->post('/usuarios', function(Request $request) {
 });
 ```
 
-## 📜 Licença
+## Licença
 
-MIT — feito com ❤️ para aprendizado.
+MIT — feito com para aprendizado.
