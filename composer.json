@@ -1,0 +1,23 @@
+{
+    "name": "phpmicro/framework",
+    "description": "Um microframework PHP minimalista",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "PhpMicro\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PhpMicro\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "start": "php -S localhost:8000 -t public",
+        "test": "vendor/bin/phpunit"
+    }
+}
